@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "0d5c223a-fc05-4a50-93ca-f52e06398e91",
+      "name": "diya",
+      "email": "divigb12@gmail.com",
+      "password": "diya"
+    }
+  ],
+  "students": [
+    {
+      "id": "142eabe8-1032-4220-b594-ddd273c9f69e",
+      "name": "diya",
+      "user": "divigb12@gmail.com"
+    }
+  ]
+}
